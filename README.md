@@ -41,7 +41,7 @@ No installs or build tools required. Clone the repo and open the file directly.
 
 ```bash
 git clone https://github.com/Mister-EF/Interface-de-Dashboard-em-Glassmorphism.git
-cd nexusui-dashboard
+cd Interface-de-Dashboard-em-Glassmorphism
 ```
 
 Then open `index.html` in your browser.
