@@ -1,4 +1,4 @@
-# NexusUI — Glassmorphism Dashboard
+# NexusUI — Glassmorphism Dashboard - Glassmorfismo déshiboard
 
 A sophisticated UI component leveraging advanced CSS techniques — `backdrop-filter`, `linear-gradient`, and layered transparency — to achieve a polished glassmorphism aesthetic. Theme toggling and interactive sidebar navigation are handled entirely in vanilla JavaScript.
 
